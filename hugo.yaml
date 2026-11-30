@@ -28,6 +28,9 @@ menu:
     - name: Research Log
       url: "research-log/"
       weight: 6
+    - name: State Space Explorer
+      url: "state-space-explorer/"
+      weight: 7
     #- name: Foraging
      # url: "links/"
 params:
