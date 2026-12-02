@@ -5,18 +5,21 @@
 {{ if .IsHome }}
 <section class="home-section" aria-labelledby="selected-work">
 <h2 id="selected-work">Selected work</h2>
-{{ partial "project-cards.html" (first 2 (sort (where .Site.RegularPages "Section" "projects") "Params.weight")) }}
+<ul>
+{{ range first 2 (sort (where .Site.RegularPages "Section" "projects") "Params.weight") }}
+<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> — {{ .Params.description }}</li>
+{{ end }}
+</ul>
 <p><a href="{{ "projects/" | relURL }}">See all projects →</a></p>
 </section>
 <section class="home-section" aria-labelledby="recent-writing">
-<h2 id="recent-writing">Notes from science and life</h2>
-<p>Ideas from my research, things I'm learning, and a little of the person behind the code.</p>
+<h2 id="recent-writing">Featured Posts</h2>
 <ul class="post-list">
 {{ range first 3 (where .Site.RegularPages "Section" "post").ByDate.Reverse }}
 <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
 {{ end }}
 </ul>
-<p><a href="{{ "about/" | relURL }}">More about me →</a> · <a href="{{ "post/" | relURL }}">All writing →</a></p>
+<p> <a href="{{ "post/" | relURL }}">All writing →</a></p>
 </section>
 {{ else }}
 <ul class="post-list">

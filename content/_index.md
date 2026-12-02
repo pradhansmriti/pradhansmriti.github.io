@@ -4,9 +4,14 @@ description: "Computational scientist working at the intersection of physics, bi
 lastmod: 2026-12-02
 ---
 <div class="home-hero">
-<p class="eyebrow">Physics · Computation · Biology · Machine learning</p>
 <h1>Hi, I'm Smriti.<br></h1>
-<p class="hero-intro">I'm a computational scientist who completed a Physics PhD in August 2026. I study how complex systems work by building physics based models that are computationally accessible and use machine learning methods and scientific computing to accelerate these simulations. Some complex systems I have worked in the past include virus assembly, behavior in ant colonies, hopfield networks etc. </p>
+<p class="hero-intro">
+I'm a computational scientist with a PhD in Physics. My work spans multiple disciplines and primarily involves using <a href="/projects/hbv-elastic-network/">physics-based modeling</a>, scientific computing, and <a href="/projects/binding-affinity-ml/">machine learning</a> to explore scientific questions.
+
+More recently, I've been exploring how AI can change the way we do science. Part of this involves building tools for <a href="/projects/agentic-vmd/">scientific visualization</a>, <a href="/projects/mol-vis-sim/">simulations</a>, and <a href="/research-log/">research documentation</a> that allow scientists to spend more of their time doing science. I'm interested in exploring what is possible with these tools, where they fall short, and how we can use AI to accelerate scientific discovery.
+
+I am deeply invested in making science open and accessible to everyone, and this website is my little contribution to that. It's where I document the <a href="/projects/">projects I'm working on</a>, share my thoughts on recent developments in science, explore questions I find myself asking, and collect things I find interesting as I browse the world. It's also, in a way, a <a href="/state-space-explorer/">state space of my musings</a>.
+</p>
 <!--
 <div class="action-links"><a class="button primary" href="/projects/">Explore my work →</a><a class="button" href="mailto:smritipradhan98@gmail.com">Get in touch</a></div>
 </div>
@@ -19,9 +24,7 @@ lastmod: 2026-12-02
 <div><h3>Curiosity across fields</h3><p>I apply machine learning to protein–ligand binding and build tools that connect natural language with molecular visualization.</p></div>
 </div>
 -->
-I'm available to start immediately for part-time or full-time roles that are at the intersection of developing physics based models for systems leveraging machine learning, llms and high performance computing. 
-
-<div class="action-links"><a class="button primary" href="/projects/">Explore my work →</a><a class="button" href="mailto:smritipradhan98@gmail.com">Email me</a><a class="button" href="https://linkedin.com/in/pradhan-smriti">Connect on LinkedIn</a><a class="button" href="/about/">About Me</a></div>
+<div class="action-links"><a class="button primary" href="/about/">About me→</a><a class="button" href="/projects/">Explore my work</a><a class="button" href="mailto:smritipradhan98@gmail.com">Email me</a></div>
 </div>
 
 

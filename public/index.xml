@@ -10,7 +10,7 @@
 		
 		
 		
-			<lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
 			<item>
@@ -42,6 +42,13 @@
 				<description>&lt;h2 id=&#34;the-question&#34;&gt;The question&lt;/h2&gt;&#xA;&lt;p&gt;How can we study the mechanics of viral assembly without tracking every atom? My work uses a coarse-grained elastic network model to represent the interactions and flexibility of Hepatitis B virus proteins.&lt;/p&gt;&#xA;&lt;h2 id=&#34;my-approach&#34;&gt;My approach&lt;/h2&gt;&#xA;&lt;p&gt;I developed the model using OpenMM and NAMD, with parameters learned from all-atom simulation data. The goal is to retain the structural and dynamical behavior relevant to assembly while making larger-scale simulations more tractable.&lt;/p&gt;</description>
 			</item>
 			<item>
+				<title>About me</title>
+				<link>http://localhost:1313/about/</link>
+				<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/about/</guid>
+				<description>&lt;p&gt;My journey into physics began under the night sky in my grandma&amp;rsquo;s village in India. Add mathematics as a love language from my dad, and you have a young theoretical physicist in the making.&lt;/p&gt;&#xA;&lt;p&gt;For the first two years of my undergraduate studies, I thought theoretical physics was my path. But my parents are teachers, and I grew up watching the impact they had on their students’ lives. I found myself drawn to questions where I could build models and see their insights tested experimentally. That led me to study ant colonies for my bachelor’s–master’s thesis.&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>Tutorial: Getting started with the Molecular Simulation Workspace</title>
 				<link>http://localhost:1313/post/2026/11/18/tutorial-getting-started-with-the-molecular-simulation-workspace/</link>
 				<pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
@@ -68,13 +75,6 @@
 				<pubDate>Tue, 27 Oct 2026 18:43:29 -0700</pubDate>
 				<guid>http://localhost:1313/post/2026/10/27/finding-my-written-voice/</guid>
 				<description>&lt;p&gt;Writing for a non-native speaker can be difficult. While I’m very good at conversations and comprehension, writing in English feels unnatural to me. Writing and editing my thesis was one of the most challenging parts of my PhD.&lt;/p&gt;&#xA;&lt;p&gt;For the longest time, even when I could express my thoughts, grammar and spotting what sounded weird were difficult for me to recognize. Scientific writing sometimes came easily because I was supposed to follow certain structures, terminologies, and wording. But things did get lost in translation. Even with Grammarly double-checking everything, I felt like it was yet another restriction on writing regularly.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>About me</title>
-				<link>http://localhost:1313/about/</link>
-				<pubDate>Sat, 10 Oct 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/about/</guid>
-				<description>&lt;p&gt;To learn more about my life journey in a philosophical way visit here. For my academic and professional journey continue here.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Experience</title>

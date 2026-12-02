@@ -16,7 +16,7 @@ menu:
     - name: About
       url: "about/"
       weight: 2
-    - name: Writing
+    - name: Posts
       url: "post/"
       weight: 5
     - name: Projects
@@ -31,8 +31,9 @@ menu:
     - name: State Space Explorer
       url: "state-space-explorer/"
       weight: 7
-    #- name: Foraging
-     # url: "links/"
+    - name: Foraging
+      url: "links/"
+      weight: 8
 params:
   description: "Smriti Pradhan: computational science, biological simulation, scientific machine learning, and notes from science and life."
   
