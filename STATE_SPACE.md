@@ -263,3 +263,19 @@ Overview field wells overlap to suggest projects can span several fields. Their 
 A snapshot of the current explorer is available at `static/state-space-explorer/`, linked from the Hugo main menu as State Space Explorer. It is an experimental separate page; the working prototype remains in `state-space-prototypes/`. The static snapshot must be refreshed deliberately when the lab changes.
 
 The curiosity lens controls were removed from the working prototype and site snapshot.
+
+## Langevin well experiment (2026-11-30)
+
+The local lab tests overdamped Langevin motion for the visible field and project contours around fixed semantic centers: dX = −kX dt + √(2D) dW, independently in two axes. The exact Ornstein–Uhlenbeck time step is used, with small display bounds, and clicking does not move field boundary outlines. The markers, labels, semantic positions, and project connection paths remain fixed; the contour movement is illustrative and the parameters have no physical units. Pause and reduced-motion stop the dynamics. This experiment is local only; the published snapshot is unchanged.
+
+## Cursor and ensemble comparison (2026-11-30)
+
+The local lab offers two overdamped Langevin studies. Cursor double uses a moving harmonic pointer tether plus a smooth weighted attraction to visible wells and Gaussian noise; it is a driven system, not an equilibrium sample. Ensemble uses 16 independent OU trajectories centered on the selected field or project. Contours are fixed and fade outward; they are illustrative rather than empirically measured probability levels. Reduced motion and pause stop both. Neither study changes the published snapshot. Browser review remains needed.
+
+## Saved comparison snapshot
+
+The current local cursor-double and ensemble comparison is saved at `state-space-prototypes/iteration-12-langevin/` with its own README and test. It is separate from the website snapshot and has not been published.
+
+## Cursor-guided ensemble
+
+In the working lab, ensemble particles experience independent noise plus harmonic attraction to both the selected basin and the pointer. When the pointer leaves, they relax toward the basin. While guided they sample a driven, pointer-dependent potential; the original stationary ensemble remains in the saved iteration-12 snapshot. The production explorer is unchanged.

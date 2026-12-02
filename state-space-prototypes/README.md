@@ -7,3 +7,9 @@ Select a field, then a project or piece of writing to send a ripple across its i
 Run `node state-space-prototypes/tests/collective-dynamics.cjs` for numerical checks. See `../STATE_SPACE.md` for the design history. Browser visual and accessibility review is still needed.
 
 For a clean full-screen landing preview, open http://localhost:8000/?landing=1. The ordinary lab remains at http://localhost:8000/.
+
+The local study uses bounded, overdamped Langevin fluctuations for field and project contours around fixed centers. Parameters are illustrative; the production snapshot is unchanged.
+
+Switch between Cursor double and Ensemble at the top. Move a mouse or trackpad over the landscape for the double; select a field or project for the ensemble. The pointer is never moved by the simulation.
+
+In the working lab, the ensemble follows the pointer while also being pulled toward the selected basin; when the pointer leaves, it relaxes back. This is a driven system while the pointer is present. The saved iteration-12 snapshot preserves the earlier stationary ensemble.

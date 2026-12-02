@@ -44,3 +44,9 @@ body{overflow:hidden}main{max-width:none;padding:0}.masthead{position:absolute;z
 /* Optional clean landing-page preview. */
 body.landing-preview{overflow:hidden}body.landing-preview .masthead,body.landing-preview .controls,body.landing-preview .motion-lab,body.landing-preview .stage-top,body.landing-preview .region-nav,body.landing-preview .map-footer,body.landing-preview .inspector,body.landing-preview footer{display:none}body.landing-preview .explorer{display:block;height:100dvh;min-height:0}body.landing-preview .stage,body.landing-preview #explore,body.landing-preview .map-wrap{height:100%;min-height:0}body.landing-preview #map{height:100%;width:100%;max-height:none}body.landing-preview #index{display:none}
 body.landing-preview #map{pointer-events:none}
+
+/* Langevin motion replaces the earlier periodic contour breathing. */
+.potential-well,.field-attractor-contour{animation:none}
+
+/* Static contour levels: stronger near the center, fading outward. */
+.potential-well .well-contour:first-child,.field-attractor-contour:first-child{stroke-opacity:.15}.potential-well .well-contour:nth-child(2),.field-attractor-contour:nth-child(2){stroke-opacity:.3}.potential-well .well-contour:nth-child(3),.field-attractor-contour:nth-child(3){stroke-opacity:.55}.study-layer{pointer-events:none}.cursor-probe{fill:#ffd6e9;fill-opacity:.3;stroke:#fff0f8;stroke-width:1.5;vector-effect:non-scaling-stroke}.ensemble-dot{fill:#ffd3e7;fill-opacity:.8;stroke:#fff;stroke-width:.35}.study-switch{display:flex;align-items:center;gap:4px;flex-wrap:wrap;padding:3px}.study-switch button[aria-pressed=true]{background:#e6c2d1;color:#1d1219}#study-description{max-width:260px;color:#cbb5c0;font-size:.7rem;line-height:1.3;margin-left:7px}@media(max-width:800px){#study-description{max-width:none;flex-basis:100%;margin:4px}}

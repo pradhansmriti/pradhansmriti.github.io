@@ -22,9 +22,9 @@ menu:
     - name: Projects
       url: "projects/"
       weight: 3
-    - name: Experience
-      url: "resume/"
-      weight: 4
+    #- name: Experience
+     # url: "resume/"
+     # weight: 4
     - name: Research Log
       url: "research-log/"
       weight: 6
