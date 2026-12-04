@@ -279,3 +279,59 @@ The current local cursor-double and ensemble comparison is saved at `state-space
 ## Cursor-guided ensemble
 
 In the working lab, ensemble particles experience independent noise plus harmonic attraction to both the selected basin and the pointer. When the pointer leaves, they relax toward the basin. While guided they sample a driven, pointer-dependent potential; the original stationary ensemble remains in the saved iteration-12 snapshot. The production explorer is unchanged.
+
+## Shared 3D potential surface (2026-12-04)
+
+The prior 3D study rendered a separate rectangular mesh for every field or project. The active prototype now constructs one obliquely projected height field per view and combines the contributions of all visible attractors into that shared surface. Overlapping wells combine smoothly; the geometry is illustrative and does not represent measured free energy or project importance. World, field and selected-project views each use their own single surface for the attractors visible at that scale. The existing contour option, navigation and project content remain available. Browser visual review is needed to assess projection, labels and framing; no production deployment is implied.
+
+## Interactive 3D explorer (2026-12-04)
+
+The active local prototype now uses a single perspective-projected 3D height field as its explorer, with the existing fields and projects placed at the wells appropriate to the current scale. Visitors can drag to rotate or use labeled rotate and tilt buttons; field selection, project details, relationships, Index, and direct About/CV/Contact links use the existing content model. The surface is an illustrative combination of wells, not a calculated energy landscape. The previous projected 2D explorer is retained in `state-space-prototypes/baseline-before-3d-explorer/`. The 3D renderer uses SVG polygons and a mathematical perspective projection, without a new dependency or a WebGL requirement.
+
+Automated structural checks exercised World, Field and Project views and verified that each builds one shared terrain with interactive markers, and that camera rotation changes the projection. Browser visual, touch and accessibility review has not yet been performed; label overlap, depth ordering, small-screen performance and the subjective feel of navigation need that review. Production is not changed.
+
+## 3D palette and spacing (2026-12-04)
+
+The local 3D explorer now shades the shared terrain in gray, muted pink and near-black, with pale markers and white labels. Its visible project layout uses a deterministic spacing pass: unrelated items repel at a larger distance while the curated project relationships act as weak proximity constraints. Distances are editorial cues rather than calculated scientific correlations; field overview placement remains separately arranged. Reduced framing margins give the wells more of the view. A representative automated layout check kept a related pair closer than an unrelated item, and structural checks passed for the three view scales and camera rotation. Browser review of contrast, overlap, visual spacing and mobile behavior is still needed. Production remains untouched.
+
+## Expanding the 3D landscape (2026-12-04)
+
+The local 3D explorer now adapts its viewBox to the available viewport, enlarges the projected spacing between wells, and extends the shared terrain beyond the visible well area so it can read as a landscape background rather than a small floating patch. The related-item proximity rules and existing palette remain. The mesh was refined to preserve detail across the larger terrain, and its framing recalculates on resize. A numerical wide-viewport check confirmed that the terrain extends across the view, and existing structural, camera and representative relationship-spacing checks passed. Visual framing, labels, rotation and performance still require browser and mobile review; no production files were changed.
+
+## Smoother 3D surface (2026-12-04)
+
+The active prototype uses a finer 72 × 72 mesh and colors each cell edge to match its fill, reducing the visible grid and antialiasing seams. The surface is still a mesh with flat color per cell, so it is an approximation of continuous shading. The larger SVG mesh increases rendering work; visual smoothness and rotation performance still need browser and mobile review. Camera and structural checks passed.
+
+## Soft black-to-pink surface (2026-12-04)
+
+The local 3D terrain now uses a smooth near-black to muted-pink gradient based on depression depth, with broader Gaussian wells for softer attractor transitions. The surface remains illustrative. Structural and camera checks passed; the appearance and rendering performance still need browser review.
+
+## Heatmap contrast (2026-12-04)
+
+The local 3D surface now blends near-black through muted lavender and pink to pale blush at deeper combined wells. This is an illustrative visual cue for overlapping depressions, not a measured relationship strength. Structural and camera checks passed; whether overlap is legible and the palette feels right still needs visual review.
+
+## Varying well depths (2026-12-04)
+
+The local 3D study now gives each field and project a stable, modest depth variation derived from its ID; it remains consistent across views. Depth is an aesthetic parameter, not a ranking, data-derived result or measured energy. Because surface color follows the combined depth, a lighter region may reflect a deeper individual well, overlapping wells, or both. Structural and camera checks passed; the effect still needs visual review.
+
+## Relationship-shaped passes (2026-12-04)
+
+The local 3D explorer now lowers the terrain along a smooth pass between visible projects that have a curated relationship. Unrecorded pairs receive no pass. The model accepts a strength between zero and one; existing relationships currently share the same provisional editorial default (0.7), because no relative strengths have been established. Well depths and transition geometry are illustrative, not measured energies or correlations. A numerical check confirmed that increasing an edge strength lowers the intervening pass. This iteration does not yet simulate transition rates or counts; browser review is needed to determine whether passes are visually legible. Production remains untouched.
+
+## Default explorer viewpoint (2026-12-04)
+
+The local State Space explorer starts with a low, reversed viewpoint approximating Smriti's reference screenshot, and Reset view restores the same camera. The exact screenshot camera values were not available, so the match is approximate and needs visual review. This is a prototype change; production remains untouched.
+
+## Content coverage and well depth (2026-12-04)
+
+The local 3D prototype replaces arbitrary per-ID depths with three manually assigned, provisional editorial coverage levels: 1 = brief introduction, 2 = developed item with an approach or substantial published piece, and 3 = richer material with multiple kinds of detail or artifacts. Depth indicates material available to explore, not project importance, quality, a measured energy, or relationship strength. Passes continue to represent separately curated connections. Colors reflect the resulting combined surface, so color can reflect both an item's depth and overlap with neighboring wells.
+
+Initial field levels: Research 3, Engineering 3, Playground 2, Notebook 2, Beyond Science 2. Initial item levels: Binding Affinity ML 3; HBV mechanics, HBV kinetics, Markov models, Molecular Simulation Workspace, AgenticVMD, gaming and writing voice 2; rare-event sampling and learning to code 1. These are working judgments based on existing site content, not automated word or link counts, and should be revised as material is added or after Smriti reviews them. The scene uses the same level for an item across views; the visible well geometry can still change with neighboring items and framing. Structural checks verify that every current field and item has an ordered level; visual and usability review remains open. Production remains unchanged.
+
+## Deeper 3D terrain (2026-12-04)
+
+All 3D surface heights in the local prototype are scaled uniformly by 1.6 to make the depressions more apparent, preserving their relative underlying depths and passes. The color scale is normalized by the same factor so the stronger geometry does not flatten the heatmap colors. Structural and camera checks passed; visual framing and appearance still need browser review.
+
+## Depth heatmap and legend (2026-12-04)
+
+The local 3D surface now uses a six-stop continuous dark charcoal, gray-lavender, mauve, pink and pale-blush depth ramp, with a small accessible Higher–Deeper legend. Color follows the combined surface height, so overlapping wells and relationship passes can also affect a pixel's color; the legend indicates terrain depth, not a precise per-project content score or measured energy. Structural and camera checks passed; visual legibility remains to be checked in a browser.
