@@ -335,3 +335,11 @@ All 3D surface heights in the local prototype are scaled uniformly by 1.6 to mak
 ## Depth heatmap and legend (2026-12-04)
 
 The local 3D surface now uses a six-stop continuous dark charcoal, gray-lavender, mauve, pink and pale-blush depth ramp, with a small accessible Higher–Deeper legend. Color follows the combined surface height, so overlapping wells and relationship passes can also affect a pixel's color; the legend indicates terrain depth, not a precise per-project content score or measured energy. Structural and camera checks passed; visual legibility remains to be checked in a browser.
+
+## Stronger relative depths (2026-12-05)
+
+The local 3D study now separates the three editorial depth levels more strongly. Research and Engineering remain assigned to the deepest level, reflecting Smriti's stated emphasis as well as the material available; other fields currently use the middle level. Existing project assignments remain unchanged. Depth is an editorial cue combining available content and current emphasis, not a measured energy or an objective quality ranking. The passes remain separately based on curated connections. Numerical checks confirm the level ordering; overlapping wells can affect the apparent combined surface and need visual review. No production deployment is implied.
+
+## Landscape labels (2026-12-05)
+
+The local 3D explorer replaces dot-and-text markers with compact, selectable dark labels. Their pale text and subtle borders are intended to sit on the terrain, with a stronger selected treatment and visible hover/keyboard focus. A screen-space spacing pass nudges overlapping labels apart. The markers retain full accessible names and the same field/project actions. Structural checks passed; actual overlap, touch target size and visual style remain to be reviewed in a browser. The production site is unchanged.
